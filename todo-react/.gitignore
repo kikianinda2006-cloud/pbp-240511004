@@ -22,7 +22,10 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+<<<<<<< HEAD
 
 node_modules/
 .vscode/
 dist/
+=======
+>>>>>>> e881563e50138491c2c573048e72a4876b79c451
